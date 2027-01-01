@@ -1,4 +1,3 @@
-from bisect import insort_left
 
 def insort_descending(a, x):
     """Insert item x in list a, and keep it sorted assuming a is sorted in descending order."""
